@@ -52,7 +52,8 @@ Map<String, Object?> getCR() {
     "id": "CR",
     "countryCode": 506,
     "internationalPrefix": "00",
-    "nationalPrefixForParsing": "(19(?:0[0-2468]|1[09]|20|66|77|99))",
+    "nationalPrefixForParsing":
+        "(19(?:0[01589]|1[129]|20|5[45]|6[56]|75|88|99))",
     "sameMobileAndFixedLinePattern": false,
     "numberFormat": [
       {

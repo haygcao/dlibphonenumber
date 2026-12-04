@@ -6,7 +6,7 @@
 Map<String, Object?> getCR() {
   return {
     "generalDesc": {
-      "nationalNumberPattern": "[19]\\d{2,3}",
+      "nationalNumberPattern": "[149]\\d{2,3}",
       "possibleLength": [3, 4]
     },
     "fixedLine": {
@@ -67,7 +67,7 @@ Map<String, Object?> getCR() {
     },
     "shortCode": {
       "nationalNumberPattern":
-          "1(?:0(?:0[0-2]|1[015]|2[0-46-8]|4[08])|1(?:0[015]|1[135-9]|2[125]?|3[2-4]|4[6-9]|55|6[1569]|7[67]|8[07]|9[0-49])|2(?:00|1[235]|2[12]|34)|3(?:11|2[12]|33)|4(?:1[14-6]|21)|5(?:15|20|5[05])|693|7(?:00|1[79]|2[02]|34|67)|818|975)|911",
+          "1(?:0(?:0[0-2]|1[015]|2[0-46-8]|4[08])|1(?:0[015]|1[135-9]|2[125]?|3[2-4]|4[6-9]|55|6[1569]|7[67]|8[07]|9[0-49])|2(?:00|1[235]|2[12]|34)|3(?:11|2[12]|33)|4(?:1[14-6]|21)|5(?:[02]0|15|5[05]|99)|6(?:00|93)|7(?:00|1[79]|2[02]|34|67|89)|818)|4(?:004|141)|911",
       "exampleNumber": "112",
       "possibleLength": [3, 4],
       "possibleLengthLocalOnly": [-1]
@@ -82,7 +82,9 @@ Map<String, Object?> getCR() {
     },
     "mobileNumberPortableRegion": false,
     "smsServices": {
-      "possibleLength": [-1],
+      "nationalNumberPattern": "4(?:00|14)\\d",
+      "exampleNumber": "4000",
+      "possibleLength": [4],
       "possibleLengthLocalOnly": [-1]
     }
   };

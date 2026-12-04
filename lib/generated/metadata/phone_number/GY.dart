@@ -17,7 +17,8 @@ Map<String, Object?> getGY() {
       "possibleLengthLocalOnly": [-1]
     },
     "mobile": {
-      "nationalNumberPattern": "(?:6\\d\\d|7(?:[0-6]\\d|70|8[016-9]))\\d{4}",
+      "nationalNumberPattern":
+          "(?:6\\d\\d|7(?:[0-6]\\d|7[089]|8[016-9]))\\d{4}",
       "exampleNumber": "6091234",
       "possibleLength": [7],
       "possibleLengthLocalOnly": [-1]

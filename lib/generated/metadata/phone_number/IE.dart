@@ -92,15 +92,8 @@ Map<String, Object?> getIE() {
       {
         "pattern": "(\\d{3})(\\d{3})(\\d{3})",
         "format": "\$1 \$2 \$3",
-        "leadingDigitsPattern": ["70"],
+        "leadingDigitsPattern": ["70|81"],
         "nationalPrefixFormattingRule": "0\$1",
-        "nationalPrefixOptionalWhenFormatting": false
-      },
-      {
-        "pattern": "(\\d{3})(\\d{3})(\\d{3})",
-        "format": "\$1 \$2 \$3",
-        "leadingDigitsPattern": ["81"],
-        "nationalPrefixFormattingRule": "(0\$1)",
         "nationalPrefixOptionalWhenFormatting": false
       },
       {
@@ -163,15 +156,8 @@ Map<String, Object?> getIE() {
       {
         "pattern": "(\\d{3})(\\d{3})(\\d{3})",
         "format": "\$1 \$2 \$3",
-        "leadingDigitsPattern": ["70"],
+        "leadingDigitsPattern": ["70|81"],
         "nationalPrefixFormattingRule": "0\$1",
-        "nationalPrefixOptionalWhenFormatting": false
-      },
-      {
-        "pattern": "(\\d{3})(\\d{3})(\\d{3})",
-        "format": "\$1 \$2 \$3",
-        "leadingDigitsPattern": ["81"],
-        "nationalPrefixFormattingRule": "(0\$1)",
         "nationalPrefixOptionalWhenFormatting": false
       },
       {

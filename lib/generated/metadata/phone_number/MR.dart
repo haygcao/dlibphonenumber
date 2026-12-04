@@ -6,7 +6,7 @@
 Map<String, Object?> getMR() {
   return {
     "generalDesc": {
-      "nationalNumberPattern": "(?:[2-4]\\d\\d|800)\\d{5}",
+      "nationalNumberPattern": "800\\d{5}|(?:[2-4]\\d|77)\\d{6}",
       "possibleLength": [8]
     },
     "fixedLine": {
@@ -16,7 +16,7 @@ Map<String, Object?> getMR() {
       "possibleLengthLocalOnly": [-1]
     },
     "mobile": {
-      "nationalNumberPattern": "[2-4][0-46-9]\\d{6}",
+      "nationalNumberPattern": "(?:[2-4][0-46-9]|77)\\d{6}",
       "exampleNumber": "22123456",
       "possibleLength": [8],
       "possibleLengthLocalOnly": [-1]
@@ -51,7 +51,7 @@ Map<String, Object?> getMR() {
       {
         "pattern": "(\\d{2})(\\d{2})(\\d{2})(\\d{2})",
         "format": "\$1 \$2 \$3 \$4",
-        "leadingDigitsPattern": ["[2-48]"],
+        "leadingDigitsPattern": ["[2-478]"],
         "nationalPrefixOptionalWhenFormatting": false
       }
     ],
@@ -59,7 +59,7 @@ Map<String, Object?> getMR() {
       {
         "pattern": "(\\d{2})(\\d{2})(\\d{2})(\\d{2})",
         "format": "\$1 \$2 \$3 \$4",
-        "leadingDigitsPattern": ["[2-48]"],
+        "leadingDigitsPattern": ["[2-478]"],
         "nationalPrefixOptionalWhenFormatting": false
       }
     ],

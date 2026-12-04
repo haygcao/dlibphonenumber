@@ -1,3 +1,9 @@
+## 1.1.78
+- Updated phone metadata for region code(s): AR, CR, DO, DZ, GE, GY, HN, IE, MR
+- Updated short number metadata for region code(s): CR
+- Updated geocoding data for country calling code(s): 504 (en)
+- Updated carrier data for country calling code(s): 31 (en), 222 (en), 592 (en), 972 (en), 995 (en), 1809 (en)
+
 ## 1.1.77
 - Updated phone metadata for region code(s): BF, CN, DZ, EE, GY, HK, KR, NO, NZ, PA, PK, RU, SN, YE
 - Updated short number metadata for region code(s): CR, KR, NZ, TW

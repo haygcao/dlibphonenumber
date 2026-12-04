@@ -7,7 +7,6 @@ Map<int, String> get1809_en() {
   return {
     18093: "Claro",
     18098: "Orange",
-    180920: "Tricom",
     180922: "Claro",
     180923: "Claro",
     180924: "Claro",
@@ -57,6 +56,14 @@ Map<int, String> get1809_en() {
     180995: "Claro",
     180997: "Orange",
     180998: "Orange",
-    180999: "Tricom"
+    180999: "Tricom",
+    1809201: "Claro",
+    1809203: "Claro",
+    1809204: "Altice",
+    1809205: "Claro",
+    1809206: "Claro",
+    1809207: "Claro",
+    1809208: "Claro",
+    1809209: "Claro"
   };
 }

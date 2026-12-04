@@ -5,6 +5,7 @@
 /// Carrier JSON data for 222_en
 Map<int, String> get222_en() {
   return {
+    2227: "Rimatel",
     22220: "Chinguitel",
     22221: "Chinguitel",
     22222: "Chinguitel",
