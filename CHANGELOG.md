@@ -1,3 +1,10 @@
+## 1.1.79
+- Updated alternate formatting data for country calling code(s): 44
+- Updated phone metadata for region code(s): AT, BL, BR, DE, GP, IM, IR, MC, MF, NO, PK, TR, TW
+- Updated geocoding data for country calling code(s): 61 (en)
+- Updated carrier data for country calling code(s): 33 (en), 44 (en), 60 (en), 972 (en)
+- Updated / refreshed time zone meta data.
+
 ## 1.1.78
 - Updated phone metadata for region code(s): AR, CR, DO, DZ, GE, GY, HN, IE, MR
 - Updated short number metadata for region code(s): CR

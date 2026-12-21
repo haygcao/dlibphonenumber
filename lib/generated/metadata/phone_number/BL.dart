@@ -11,7 +11,7 @@ Map<String, Object?> getBL() {
     },
     "fixedLine": {
       "nationalNumberPattern":
-          "(?:59(?:0(?:2[7-9]|3[3-7]|5[12]|87)|87\\d)|80[6-9]\\d\\d)\\d{4}",
+          "(?:59(?:0(?:[0-589]\\d|6[0-689]|7[07-9])|87\\d)|80[6-9]\\d\\d)\\d{4}",
       "exampleNumber": "590271234",
       "possibleLength": [9],
       "possibleLengthLocalOnly": [-1]

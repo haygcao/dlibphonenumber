@@ -11,7 +11,7 @@ Map<String, Object?> getMF() {
     },
     "fixedLine": {
       "nationalNumberPattern":
-          "(?:59(?:0(?:0[079]|[14]3|[27][79]|3[03-7]|5[0-268]|87)|87\\d)|80[6-9]\\d\\d)\\d{4}",
+          "(?:59(?:0(?:[0-589]\\d|6[0-689]|7[07-9])|87\\d)|80[6-9]\\d\\d)\\d{4}",
       "exampleNumber": "590271234",
       "possibleLength": [9],
       "possibleLengthLocalOnly": [-1]

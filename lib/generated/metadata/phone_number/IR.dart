@@ -6,7 +6,8 @@
 Map<String, Object?> getIR() {
   return {
     "generalDesc": {
-      "nationalNumberPattern": "[1-9]\\d{9}|(?:[1-8]\\d\\d|9)\\d{3,4}",
+      "nationalNumberPattern":
+          "(?:[1-8]\\d\\d|9)\\d{3,4}|(?:[1-8]\\d|9[0-79])\\d{8}",
       "possibleLength": [4, 5, 6, 7, 10],
       "possibleLengthLocalOnly": [4, 5, 8]
     },

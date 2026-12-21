@@ -47,7 +47,9 @@ Map<String, Object?> get44() {
       {
         "pattern": "(\\d{3})(\\d{4})(\\d{3})",
         "format": "\$1 \$2 \$3",
-        "leadingDigitsPattern": ["1(?:1|[2-69]1)|20|[389]|7(?:[1-57-9]|624)"],
+        "leadingDigitsPattern": [
+          "1(?:1|[2-69]1)|20|[389]|7(?:[1-57-9]|62[04])"
+        ],
         "nationalPrefixOptionalWhenFormatting": false
       },
       {
@@ -59,7 +61,9 @@ Map<String, Object?> get44() {
       {
         "pattern": "(\\d{4})(\\d{3})(\\d{3})",
         "format": "\$1 \$2 \$3",
-        "leadingDigitsPattern": ["1(?:[2-69][02-9]|[78])|3|7(?:[1-57-9]|624)"],
+        "leadingDigitsPattern": [
+          "1(?:[2-69][02-9]|[78])|3|7(?:[1-57-9]|62[04])"
+        ],
         "nationalPrefixOptionalWhenFormatting": false
       },
       {
@@ -79,7 +83,9 @@ Map<String, Object?> get44() {
       {
         "pattern": "(\\d{3})(\\d{4})(\\d{3})",
         "format": "\$1 \$2 \$3",
-        "leadingDigitsPattern": ["1(?:1|[2-69]1)|20|[389]|7(?:[1-57-9]|624)"],
+        "leadingDigitsPattern": [
+          "1(?:1|[2-69]1)|20|[389]|7(?:[1-57-9]|62[04])"
+        ],
         "nationalPrefixOptionalWhenFormatting": false
       },
       {
@@ -91,7 +97,9 @@ Map<String, Object?> get44() {
       {
         "pattern": "(\\d{4})(\\d{3})(\\d{3})",
         "format": "\$1 \$2 \$3",
-        "leadingDigitsPattern": ["1(?:[2-69][02-9]|[78])|3|7(?:[1-57-9]|624)"],
+        "leadingDigitsPattern": [
+          "1(?:[2-69][02-9]|[78])|3|7(?:[1-57-9]|62[04])"
+        ],
         "nationalPrefixOptionalWhenFormatting": false
       },
       {

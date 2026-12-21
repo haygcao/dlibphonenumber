@@ -3262,7 +3262,8 @@ class TimezoneMetadataMap {
       61891712: "Australia/Adelaide&Australia/Perth&Indian/Christmas",
       61891958: "Indian/Christmas",
       61891959: "Australia/Adelaide&Australia/Perth&Indian/Cocos",
-      353539253: "Europe/Guernsey&Europe/Isle_of_Man&Europe/London"
+      353539253: "Europe/Guernsey&Europe/Isle_of_Man&Europe/London",
+      617459978: "Australia/Brisbane"
     };
   }
 }

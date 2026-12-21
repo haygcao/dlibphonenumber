@@ -18,7 +18,7 @@ Map<String, Object?> getIM() {
     },
     "mobile": {
       "nationalNumberPattern":
-          "76245[06]\\d{4}|7(?:4576|[59]24\\d|624[0-4689])\\d{5}",
+          "76245[06]\\d{4}|7(?:4576|[59]24\\d|62(?:0\\d|4[0-4689]))\\d{5}",
       "exampleNumber": "7924123456",
       "possibleLength": [10],
       "possibleLengthLocalOnly": [-1]
@@ -64,7 +64,6 @@ Map<String, Object?> getIM() {
       "possibleLengthLocalOnly": [-1]
     },
     "mainCountryForCode": false,
-    "leadingDigits": "74576|(?:16|7[56])24",
     "noInternationalDialling": {
       "possibleLength": [-1],
       "possibleLengthLocalOnly": [-1]

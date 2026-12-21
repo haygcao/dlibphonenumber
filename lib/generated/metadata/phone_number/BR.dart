@@ -7,7 +7,7 @@ Map<String, Object?> getBR() {
   return {
     "generalDesc": {
       "nationalNumberPattern":
-          "[1-467]\\d{9,10}|55[0-46-9]\\d{8}|[34]\\d{7}|55\\d{7,8}|(?:5[0-46-9]|[89]\\d)\\d{7,9}",
+          "[1-467]\\d{9,10}|55[1-46-9]\\d{8}|[34]\\d{7}|55\\d{7,8}|(?:5[0-46-9]|[89]\\d)\\d{7,9}",
       "possibleLength": [8, 9, 10, 11],
       "possibleLengthLocalOnly": [8, 9]
     },

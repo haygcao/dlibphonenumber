@@ -6,7 +6,8 @@
 Map<String, Object?> getTW() {
   return {
     "generalDesc": {
-      "nationalNumberPattern": "[2-689]\\d{8}|7\\d{9,10}|[2-8]\\d{7}|2\\d{6}",
+      "nationalNumberPattern":
+          "(?:00801|[2-689]\\d\\d)\\d{6}|7\\d{9,10}|[2-8]\\d{7}|2\\d{6}",
       "possibleLength": [7, 8, 9, 10, 11]
     },
     "fixedLine": {
@@ -23,9 +24,9 @@ Map<String, Object?> getTW() {
       "possibleLengthLocalOnly": [-1]
     },
     "tollFree": {
-      "nationalNumberPattern": "80[0-79]\\d{6}|800\\d{5}",
+      "nationalNumberPattern": "(?:00801|80[0-79])\\d{6}|800\\d{5}",
       "exampleNumber": "800123456",
-      "possibleLength": [8, 9],
+      "possibleLength": [8, 9, 11],
       "possibleLengthLocalOnly": [-1]
     },
     "premiumRate": {
@@ -117,6 +118,12 @@ Map<String, Object?> getTW() {
         "leadingDigitsPattern": ["7"],
         "nationalPrefixFormattingRule": "0\$1",
         "nationalPrefixOptionalWhenFormatting": false
+      },
+      {
+        "pattern": "(\\d{5})(\\d{2})(\\d{4})",
+        "format": "\$1 \$2 \$3",
+        "leadingDigitsPattern": ["0"],
+        "nationalPrefixOptionalWhenFormatting": false
       }
     ],
     "intlNumberFormat": [
@@ -186,7 +193,8 @@ Map<String, Object?> getTW() {
     },
     "mainCountryForCode": false,
     "noInternationalDialling": {
-      "possibleLength": [-1],
+      "nationalNumberPattern": "00801\\d{6}",
+      "possibleLength": [11],
       "possibleLengthLocalOnly": [-1]
     },
     "uan": {

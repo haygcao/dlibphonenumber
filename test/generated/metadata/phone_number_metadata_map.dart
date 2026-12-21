@@ -27,6 +27,7 @@ import 'phone_number/BS.dart';
 import 'phone_number/BY.dart';
 import 'phone_number/CA.dart';
 import 'phone_number/CC.dart';
+import 'phone_number/CL.dart';
 import 'phone_number/CN.dart';
 import 'phone_number/CO.dart';
 import 'phone_number/CX.dart';
@@ -85,6 +86,7 @@ class PhoneNumberMetadataMap extends MetadataMapLoader {
       'BY': getBY(),
       'CA': getCA(),
       'CC': getCC(),
+      'CL': getCL(),
       'CN': getCN(),
       'CO': getCO(),
       'CX': getCX(),
@@ -139,6 +141,7 @@ class PhoneNumberMetadataMap extends MetadataMapLoader {
       "52": ["MX"],
       "54": ["AR"],
       "55": ["BR"],
+      "56": ["CL"],
       "57": ["CO"],
       "61": ["AU", "CC", "CX"],
       "64": ["NZ"],

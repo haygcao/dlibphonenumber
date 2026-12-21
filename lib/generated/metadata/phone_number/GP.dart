@@ -11,7 +11,7 @@ Map<String, Object?> getGP() {
     },
     "fixedLine": {
       "nationalNumberPattern":
-          "(?:59(?:0(?:0[1-68]|[14][0-24-9]|2[0-68]|3[1-9]|5[3-579]|[68][0-689]|7[08]|9\\d)|87\\d)|80[6-9]\\d\\d)\\d{4}",
+          "(?:59(?:0(?:[0-589]\\d|6[0-689]|7[07-9])|87\\d)|80[6-9]\\d\\d)\\d{4}",
       "exampleNumber": "590201234",
       "possibleLength": [9],
       "possibleLengthLocalOnly": [-1]

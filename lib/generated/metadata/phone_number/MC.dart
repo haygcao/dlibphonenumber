@@ -51,9 +51,15 @@ Map<String, Object?> getMC() {
     "sameMobileAndFixedLinePattern": false,
     "numberFormat": [
       {
+        "pattern": "(\\d{2})(\\d{2})(\\d{2})(\\d{2})",
+        "format": "\$1 \$2 \$3 \$4",
+        "leadingDigitsPattern": ["80"],
+        "nationalPrefixOptionalWhenFormatting": false
+      },
+      {
         "pattern": "(\\d{3})(\\d{3})(\\d{2})",
         "format": "\$1 \$2 \$3",
-        "leadingDigitsPattern": ["87"],
+        "leadingDigitsPattern": ["8"],
         "nationalPrefixOptionalWhenFormatting": false
       },
       {
@@ -66,7 +72,7 @@ Map<String, Object?> getMC() {
       {
         "pattern": "(\\d{2})(\\d{2})(\\d{2})(\\d{2})",
         "format": "\$1 \$2 \$3 \$4",
-        "leadingDigitsPattern": ["[389]"],
+        "leadingDigitsPattern": ["[39]"],
         "nationalPrefixOptionalWhenFormatting": false
       },
       {
@@ -88,7 +94,7 @@ Map<String, Object?> getMC() {
       {
         "pattern": "(\\d{2})(\\d{2})(\\d{2})(\\d{2})",
         "format": "\$1 \$2 \$3 \$4",
-        "leadingDigitsPattern": ["[389]"],
+        "leadingDigitsPattern": ["[39]"],
         "nationalPrefixOptionalWhenFormatting": false
       },
       {
